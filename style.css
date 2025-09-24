@@ -1,0 +1,42 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  margin: 40px;
+  background: #f7adad;
+  color: #ffffff;
+
+}
+
+h3{
+background: #a5b5be;
+}
+
+.profile {
+  margin-bottom: 20px;
+}
+
+.profile img {
+  display: block;
+  margin: 0 auto;   
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+}
+
+
+h3, p, b, i {
+font-family: "Times New Roman", Times, serif;
+color: white;         
+padding: 5px 10px;     
+text-align: left;     
+}
+
+h1 {
+margin: 0; 
+}
+
+p {
+margin: 5px 0 0 0; 
+}
+
